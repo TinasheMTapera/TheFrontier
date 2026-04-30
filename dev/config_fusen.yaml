@@ -1,0 +1,15 @@
+flat_start.Rmd:
+  path: dev/flat_start.Rmd
+  state: active
+  R: R/start.R
+  tests: tests/testthat/test-start.R
+  vignettes: vignettes/start.Rmd
+  inflate:
+    flat_file: dev/flat_start.Rmd
+    vignette_name: Start
+    open_vignette: false
+    check: true
+    document: true
+    overwrite: 'yes'
+    clean: ask
+    codecov: false

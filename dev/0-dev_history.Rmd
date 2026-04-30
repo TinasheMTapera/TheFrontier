@@ -16,15 +16,15 @@ All commands that you use to use when developing packages...
 fusen::fill_description(
   pkg = here::here(),
   fields = list(
-    Title = "Build A Package From Rmarkdown File",
-    Description = "Use Rmarkdown First method to build your package. Start your package with documentation. Everything can be set from a Rmarkdown file in your project.",
+    Title = "THe Frontier: A Game About Data Science",
+    Description = "A game about doing data science the right way, with the right tools, and sharing it with the world.",
     `Authors@R` = c(
-      person("John", "Doe", email = "john@email.me", role = c("aut", "cre"), comment = c(ORCID = "0000-0000-0000-0000"))
+      person(given = c("Tinashe", "Michael"), family = "Tapera", email = "tinashemtapera@gmail.com", role = c("aut", "cre"), comment = c(ORCID = "0000-0001-9080-5010"))
     )
   )
 )
 # Define License with use_*_license()
-usethis::use_mit_license("John Doe")
+usethis::use_mit_license("Tinashe M. Tapera")
 ```
 
 # All-in-one function to deploy publicly on GitHub
@@ -56,7 +56,7 @@ remotes::install_local()
 # README
 usethis::use_readme_rmd()
 # Code of Conduct
-usethis::use_code_of_conduct("contact@fake.com")
+usethis::use_code_of_conduct("Tinashe M. Tapera <tinashemtapera@gmail.com>")
 # NEWS
 usethis::use_news_md()
 ```

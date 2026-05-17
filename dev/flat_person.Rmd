@@ -1,0 +1,78 @@
+---
+title: "flat_person.Rmd empty"
+output: html_document
+editor_options: 
+  chunk_output_type: console
+---
+
+```{r development, include=FALSE}
+library(testthat)
+```
+
+```{r development-load}
+# Load already included functions if relevant
+pkgload::load_all(export_all = FALSE)
+```
+
+In The Frontier, everyone is a `person`. We use the `utils::person()` function to create people. 
+You can use it to create yourself as a person, and then use that person in various ways in The Frontier.
+
+A person get's verified when they pass personhood tests. You can use `testthat::expect_person()` to check if a person is valid.
+
+```{r}
+# Create a person for yourself
+tinashe <- person(
+  given = c("Tinashe", "Michael"),
+  family = "Tapera"
+)
+```
+
+```{r}
+tinashe
+```
+
+I can verify that I'm a person by writing a unit test:
+
+```{r}
+test_that("Tinashe is a person", {
+  
+  expect_true(class(tinashe) == "person")
+
+})
+```
+
+# person
+
+```{r development-person}
+# Prepare the code of your function here
+```
+
+```{r function-person}
+#' person Title
+#'
+#' @return 1
+#' @export
+#'
+#' @examples
+person <- function() {
+  1
+}
+```
+
+```{r examples-person}
+person()
+```
+
+```{r tests-person}
+test_that("person works", {
+  expect_true(inherits(person, "function"))
+})
+```
+
+
+```{r development-inflate, eval=FALSE}
+# Run but keep eval=FALSE to avoid infinite loop
+# Execute in the console directly
+fusen::inflate(flat_file = "dev/flat_person.Rmd", vignette_name = "Go further")
+```
+

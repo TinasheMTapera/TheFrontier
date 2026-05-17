@@ -1,4 +1,4 @@
 library(testthat)
 library(TheFrontier)
 
-test_check("TheFrontier", reporter = "The Frontier")
+test_check("TheFrontier")

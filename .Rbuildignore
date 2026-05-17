@@ -3,3 +3,10 @@
 ^LICENSE\.md$
 ^README\.Rmd$
 ^CODE_OF_CONDUCT\.md$
+
+rv/*
+.vscode/*
+sandbox/*
+^_pkgdown\.yml$
+^docs$
+^pkgdown$

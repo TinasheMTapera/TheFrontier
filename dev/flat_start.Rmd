@@ -25,7 +25,7 @@ This function starts the game. It is the first function that you will need to im
 ```{r function-start}
 #' start Title
 #'
-#' importFrom cli cli_alert, cli_alert_danger, cli_alert_warning
+#' importFrom cli cli_alert, cli_alert_danger, cli_alert_warning, cli_alert_success
 #' importFrom utils readline normalizePath
 #' importFrom fs dir_exists dir_create
 #' 

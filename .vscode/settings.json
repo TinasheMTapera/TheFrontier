@@ -5,12 +5,16 @@
         "/Users/tit420/projects/TheFrontier/rv/library/4.5/arm64",
         "/Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/library"
     ],
-    "r.rterm.mac": "/Users/tit420/.cargo/bin/arf",
+    "r.rterm.linux": "/opt/homebrew/bin/arf",
+    "r.rterm.mac": "/opt/homebrew/bin/arf",
     "r.rpath.mac": "/usr/local/bin/R",
     "python.terminal.activateEnvInCurrentTerminal": true,
     "r.alwaysUseActiveTerminal": true,
     "r.bracketedPaste": true,
     "r.sessionWatcher": true,
     //"r.useRenvLibPath": true,
-    "mssql.autoRevealResultsPanel": true
+    //"mssql.autoRevealResultsPanel": true,
+    "cSpell.ignoreWords": [
+        "pkgload"
+    ]
 }

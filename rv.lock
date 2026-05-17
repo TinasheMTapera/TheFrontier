@@ -913,6 +913,13 @@ dependencies = [
 ]
 
 [[packages]]
+name = "remotes"
+version = "2.5.0"
+source = { repository = "https://packagemanager.posit.co/cran/latest" }
+force_source = false
+dependencies = []
+
+[[packages]]
 name = "rex"
 version = "1.2.2"
 source = { repository = "https://cloud.r-project.org/" }

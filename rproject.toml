@@ -20,4 +20,6 @@ dependencies = [
     "fusen",
     "fledge",
     { name = "httpgd", git = "https://github.com/nx10/httpgd", tag = "v2.1.4" },
+    "remotes",
+    "usethis",
 ]

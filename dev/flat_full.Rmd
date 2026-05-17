@@ -17,39 +17,33 @@ library(testthat)
 pkgload::load_all(export_all = FALSE)
 ```
 
-In The Frontier, everyone is a `person`. We use the `utils::person()` function to create people. 
-You can use it to create yourself as a person, and then use that person in various ways in The Frontier.
-
-A person get's verified when they pass personhood tests. You can use `testthat::expect_person()` to check if a person is valid.
-
-```{r}
-# Create a person for yourself
-tinashe <- person(
-  given = c("Tinashe", "Michael"),
-  family = "Tapera"
-)
-```
-
-```{r}
-tinashe
-```
-
-I can verify that I'm a person by writing a unit test:
-
-```{r}
-test_that("Tinashe is a person", {
-  
-  expect_true(class(tinashe) == "person")
-
-})
-```
-
-And just like that, we have a person in the Frontier.
-
 ## The Frontier
 
-To start The Frontier, you need to pick a directory to be your Frontier. Use `TheFrontier::start_frontier()` 
-to start your Frontier in a directory of your choice.
+The Frontier is a package that runs a game on a server. This server is
+usually a lab directory on an HPC cluster. The game is played by
+running an R function that creates a Frontier Tree.
+
+At the top of the frontier tree is a yaml file that contains the
+Frontier score configuration. For each category in the Frontier,
+the user is granted points based on the presence of certain files or directories. 
+The yaml file is created by the start() function, 
+which records who started the Frontier and when.
+
+This is important because that information may get passed on to 
+later functions that the game will call to calculate scores and maintain playability.
+
+The Frontier is designed to encourage best practices in data science and project management,
+by rewarding players for organizing their projects in a clear and efficient way.
+
+## `start()` function
+
+The start function initializes the game by first creating a lab directory space
+and creating a yaml file in the specified directory. The yaml file contains
+the game master (the player who started the game) and the date and time when the game was started.
+
+So, for the first check, we just make sure that there is a yaml file
+in the specified directory:
+
 
 
 

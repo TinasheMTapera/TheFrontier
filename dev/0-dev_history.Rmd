@@ -21,7 +21,8 @@ fusen::fill_description(
     `Authors@R` = c(
       person(given = c("Tinashe", "Michael"), family = "Tapera", email = "tinashemtapera@gmail.com", role = c("aut", "cre"), comment = c(ORCID = "0000-0001-9080-5010"))
     )
-  )
+  ),
+  overwrite = TRUE
 )
 # Define License with use_*_license()
 usethis::use_mit_license("Tinashe M. Tapera")

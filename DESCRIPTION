@@ -1,13 +1,24 @@
 Package: TheFrontier
-Version: 0.0.0.9000
 Title: THe Frontier: A Game About Data Science
-Description: A game about doing data science the right way, with the right tools, and sharing it with the world.
-Authors@R: person(given = c("Tinashe", "Michael"),
-       family = "Tapera",
-       role = c("aut", "cre"),
-       email = "tinashemtapera@gmail.com",
-       comment = c(ORCID = "0000-0001-9080-5010"))
+Version: 0.0.0.9000
+Authors@R: 
+    person(c("Tinashe", "Michael"), "Tapera", , "tinashemtapera@gmail.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0001-9080-5010"))
+Description: A game about doing data science the right way, with the right
+    tools, and sharing it with the world.
 License: MIT + file LICENSE
+Suggests: 
+    cli,
+    fs,
+    knitr,
+    rmarkdown,
+    testthat,
+    withr
+VignetteBuilder: 
+    knitr
+Config/fusen/version: 0.7.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
+Imports: 
+    magrittr

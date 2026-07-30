@@ -129,3 +129,6 @@ Backups.backupdb
 MobileBackups.trash
 tmbootpicker.efi
 docs
+
+/.quarto/
+**/*.quarto_ipynb

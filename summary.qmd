@@ -1,0 +1,103 @@
+# Summary
+
+Modern data platforms are the accumulated engineering knowledge of organizations that learned to manage data at scale. Although academic research has different incentives, it faces many of the same coordination problems. This book translates the architectural lessons behind industry data platforms into an incremental, open-source framework that research groups can adopt from their first day, growing capability alongside their science rather than waiting for a complete platform to exist.
+
+# The Pattern
+
+1. The Problem
+
+Describe a pain point that any researcher can recognize.
+
+“You’ve downloaded the same DHS dataset three times. One student cleaned it differently than another. Which version should the lab use?”
+
+No Frontier terminology yet—just the problem.
+
+⸻
+
+2. The Industry Story
+
+Introduce the company or technology that became famous for addressing this class of problem.
+
+For example:
+
+* dbt for transformation
+* Databricks for lakehouses
+* Airflow for orchestration
+* Git for version control
+* Docker for reproducibility
+* Great Expectations for data quality
+* DataHub for catalogs
+* DVC/DataLad for data versioning
+
+Tell a concise history:
+
+Airbnb had hundreds of SQL scripts…
+
+They became impossible to manage…
+
+dbt emerged…
+
+Later testing was added…
+
+Later documentation…
+
+Later lineage…
+
+The point is not advertising the product—it’s explaining why the ideas evolved.
+
+⸻
+
+3. The Academic Translation
+
+Then ask:
+
+What does this look like in a lab with one PI, two graduate students, and an RSE?
+
+The answer is almost never “install dbt Cloud.”
+
+Instead it might be:
+
+Put transformations in one folder.
+
+Give them names.
+
+Write a test.
+
+Commit them to Git.
+
+Same capability.
+
+Different scale.
+
+⸻
+
+4. The Frontier Skill Tree
+
+Now present five increasingly capable implementations.
+
+For example:
+
+Transformation
+
+* ★ Notebook cells
+* ★★ Shared scripts
+* ★★★ Pipeline with tests
+* ★★★★ Automated documentation
+* ★★★★★ Certified Treasury workflow
+
+Notice that this isn’t a maturity ranking; it’s a menu of investments.
+
+⸻
+
+5. The Frontier Story
+
+Finally show where this fits.
+
+This becomes the Refineries.
+
+or
+
+This becomes the Treasury.
+
+Now readers understand why the Frontier contains that component.
+
